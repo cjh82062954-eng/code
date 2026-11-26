@@ -1,5 +1,5 @@
 #mission3 
-
+ 
 1. 실행 방법
 실행 환경: Python 3.8 이상 
 파일 위치: `main.py`와 동일한 디렉터리에 `data.json` 파일을 배치합니다.
